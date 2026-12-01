@@ -4,6 +4,8 @@
 
 [![Deploy to Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenStarTracker)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/github-star-tracker?utm_source=github&utm_medium=readme&utm_campaign=OpenStarTracker): working internal apps you add to your workspace and adapt to your business.
+
 An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 GitHub shows you a star count and fourteen days of traffic. Ask it how many
