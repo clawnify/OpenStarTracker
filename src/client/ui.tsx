@@ -136,10 +136,10 @@ export function Banner({ tone, children }: { tone: "info" | "warning" | "danger"
 /** Row 1 of the toolbar: identity at the left, the page's actions at the right. */
 export function Toolbar({ title, meta, children }: { title: ReactNode; meta?: ReactNode; children?: ReactNode }) {
   return (
-    <div className="flex min-h-14 flex-wrap items-center gap-x-4 gap-y-2 border-b border-border px-6 py-3">
-      <div className="min-w-0 flex-1">
-        <h1 className="truncate text-[1.375rem] leading-tight font-semibold tracking-[-0.01em]">{title}</h1>
-        {meta && <div className="mt-0.5 text-[0.8125rem] text-muted">{meta}</div>}
+    <div className="flex min-h-10 flex-wrap items-center gap-x-4 gap-y-2 border-b border-border px-4 py-1">
+      <div className="flex min-w-0 flex-1 items-center gap-2">
+        <h1 className="max-w-full shrink-0 truncate text-sm leading-tight font-semibold">{title}</h1>
+        {meta && <div className="truncate text-[0.8125rem] text-muted">{meta}</div>}
       </div>
       {children && <div className="flex flex-wrap items-center gap-2">{children}</div>}
     </div>
